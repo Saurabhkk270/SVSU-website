@@ -1,0 +1,1069 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Shri Vishwakarma Skill University – SVSU</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet"/>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy: #003366;
+      --gold: #C8973A;
+      --gold-light: #F5C842;
+      --saffron: #FF6600;
+      --white: #FFFFFF;
+      --gray: #F4F6FA;
+      --text: #1a1a2e;
+      --muted: #5a6a7e;
+    }
+
+    body { font-family: 'Poppins', sans-serif; color: var(--text); background: #fff; overflow-x: hidden; }
+
+    /* ── TOP STRIP ── */
+    .top-strip {
+      background: var(--navy);
+      color: #cce0ff;
+      font-size: 0.72rem;
+      padding: 5px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .top-strip a { color: var(--gold-light); text-decoration: none; margin-left: 14px; }
+
+    /* ── HEADER ── */
+    header {
+      background: linear-gradient(135deg, #002244 0%, #004080 60%, #00539C 100%);
+      padding: 18px 40px;
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      position: relative;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.35);
+    }
+    .logo-circle {
+      width: 90px; height: 90px;
+      border-radius: 50%;
+      background: var(--white);
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+      border: 4px solid var(--gold);
+      overflow: hidden;
+      box-shadow: 0 0 0 3px rgba(200,151,58,0.35);
+    }
+    .logo-circle img {
+      width: 80px; height: 80px; object-fit: contain;
+    }
+    .logo-svg {
+      width: 70px; height: 70px;
+    }
+    .header-text { flex: 1; }
+    .header-text .hindi {
+      font-family: 'Tiro Devanagari Hindi', serif;
+      font-size: 1.05rem;
+      color: var(--gold-light);
+      letter-spacing: 1px;
+    }
+    .header-text h1 {
+      font-size: 1.55rem;
+      font-weight: 800;
+      color: #fff;
+      line-height: 1.15;
+      letter-spacing: 0.5px;
+    }
+    .header-text .subtitle {
+      font-size: 0.78rem;
+      color: #aac8f0;
+      margin-top: 3px;
+      letter-spacing: 0.8px;
+    }
+    .header-right {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 8px;
+    }
+    .header-right .badges {
+      display: flex; gap: 8px;
+    }
+    .badge {
+      background: var(--gold);
+      color: var(--navy);
+      font-size: 0.65rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 20px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .badge.nirf {
+      background: var(--saffron);
+      color: #fff;
+    }
+    .header-right .accred {
+      font-size: 0.65rem;
+      color: #aac8f0;
+      text-align: right;
+    }
+
+    /* ── NAV ── */
+    nav {
+      background: #002244;
+      border-top: 3px solid var(--gold);
+      position: sticky; top: 0; z-index: 100;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      padding: 0 30px;
+    }
+    nav ul li a {
+      display: block;
+      padding: 13px 16px;
+      color: #cce0ff;
+      text-decoration: none;
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+      transition: color 0.2s, background 0.2s;
+    }
+    nav ul li a:hover,
+    nav ul li a.active {
+      color: var(--gold-light);
+      background: rgba(255,255,255,0.06);
+    }
+
+    /* ── HERO ── */
+    .hero {
+      position: relative;
+      height: 480px;
+      overflow: hidden;
+      background: linear-gradient(160deg, #001a33 0%, #002f5f 50%, #004080 100%);
+    }
+    .hero-bg {
+      position: absolute; inset: 0;
+      background-image:
+        radial-gradient(ellipse at 20% 50%, rgba(200,151,58,0.12) 0%, transparent 60%),
+        radial-gradient(ellipse at 80% 30%, rgba(0,83,156,0.25) 0%, transparent 60%);
+    }
+    /* Grid pattern overlay */
+    .hero-bg::after {
+      content: '';
+      position: absolute; inset: 0;
+      background-image:
+        linear-gradient(rgba(200,151,58,0.06) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(200,151,58,0.06) 1px, transparent 1px);
+      background-size: 50px 50px;
+    }
+    .hero-content {
+      position: relative; z-index: 2;
+      display: flex; align-items: center; justify-content: center;
+      height: 100%;
+      flex-direction: column;
+      text-align: center;
+      padding: 0 40px;
+    }
+    .hero-tag {
+      background: var(--gold);
+      color: var(--navy);
+      font-size: 0.7rem;
+      font-weight: 800;
+      padding: 5px 18px;
+      border-radius: 20px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+      display: inline-block;
+    }
+    .hero-content h2 {
+      font-size: 2.8rem;
+      font-weight: 800;
+      color: #fff;
+      line-height: 1.15;
+      max-width: 700px;
+    }
+    .hero-content h2 span { color: var(--gold-light); }
+    .hero-content p {
+      color: #9dc5ee;
+      font-size: 1rem;
+      margin-top: 14px;
+      max-width: 550px;
+    }
+    .hero-btns {
+      margin-top: 28px;
+      display: flex; gap: 14px;
+    }
+    .btn-primary {
+      background: var(--gold);
+      color: var(--navy);
+      padding: 12px 28px;
+      border-radius: 6px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      text-decoration: none;
+      transition: background 0.2s, transform 0.15s;
+    }
+    .btn-primary:hover { background: var(--gold-light); transform: translateY(-2px); }
+    .btn-outline {
+      background: transparent;
+      color: #fff;
+      padding: 12px 28px;
+      border-radius: 6px;
+      border: 2px solid rgba(255,255,255,0.35);
+      font-weight: 600;
+      font-size: 0.9rem;
+      text-decoration: none;
+      transition: border-color 0.2s, background 0.2s;
+    }
+    .btn-outline:hover { border-color: var(--gold-light); background: rgba(200,151,58,0.1); }
+
+    /* ── TICKER ── */
+    .ticker-wrap {
+      background: var(--saffron);
+      color: #fff;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 8px 0;
+      overflow: hidden;
+      white-space: nowrap;
+    }
+    .ticker-label {
+      background: var(--navy);
+      color: var(--gold-light);
+      padding: 0 14px;
+      margin-right: 16px;
+      font-size: 0.75rem;
+      letter-spacing: 1px;
+    }
+    .ticker-inner {
+      display: inline-block;
+      animation: ticker 28s linear infinite;
+    }
+    @keyframes ticker {
+      0% { transform: translateX(100vw); }
+      100% { transform: translateX(-100%); }
+    }
+
+    /* ── STATS BAR ── */
+    .stats-bar {
+      background: var(--gray);
+      border-bottom: 3px solid var(--gold);
+      display: flex; justify-content: space-around;
+      padding: 22px 40px;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .stat-item { text-align: center; }
+    .stat-item .num {
+      font-size: 2rem;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1;
+    }
+    .stat-item .num span { color: var(--saffron); }
+    .stat-item .lbl {
+      font-size: 0.72rem;
+      color: var(--muted);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-top: 4px;
+    }
+
+    /* ── SECTIONS ── */
+    section { padding: 60px 40px; }
+    .section-title {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    .section-title .tag {
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--saffron);
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+    .section-title h3 {
+      font-size: 2rem;
+      font-weight: 800;
+      color: var(--navy);
+      margin-top: 6px;
+      position: relative;
+      display: inline-block;
+    }
+    .section-title h3::after {
+      content: '';
+      display: block;
+      width: 60px;
+      height: 4px;
+      background: var(--gold);
+      border-radius: 2px;
+      margin: 10px auto 0;
+    }
+
+    /* ── ABOUT ── */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 50px;
+      align-items: center;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    .about-img {
+      border-radius: 12px;
+      overflow: hidden;
+      position: relative;
+    }
+    .about-img img {
+      width: 100%;
+      height: 320px;
+      object-fit: cover;
+      display: block;
+    }
+    /* Placeholder for campus image */
+    .campus-placeholder {
+      width: 100%;
+      height: 320px;
+      background: linear-gradient(135deg, #002244, #004080);
+      border-radius: 12px;
+      display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      color: rgba(255,255,255,0.6);
+      font-size: 0.85rem;
+      border: 2px solid var(--gold);
+      position: relative;
+      overflow: hidden;
+    }
+    .campus-placeholder::before {
+      content: '';
+      position: absolute; inset: 0;
+      background-image:
+        linear-gradient(rgba(200,151,58,0.08) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(200,151,58,0.08) 1px, transparent 1px);
+      background-size: 30px 30px;
+    }
+    .campus-placeholder .bldg-icon {
+      font-size: 4rem;
+      margin-bottom: 10px;
+    }
+    .about-text h3 {
+      font-size: 1.6rem;
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: 14px;
+    }
+    .about-text p {
+      color: var(--muted);
+      font-size: 0.9rem;
+      line-height: 1.8;
+      margin-bottom: 14px;
+    }
+    .about-text .highlight {
+      background: var(--gray);
+      border-left: 4px solid var(--gold);
+      padding: 12px 16px;
+      border-radius: 0 8px 8px 0;
+      font-style: italic;
+      color: var(--navy);
+      font-size: 0.88rem;
+    }
+
+    /* ── PROGRAMS ── */
+    .programs { background: var(--gray); }
+    .prog-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    .prog-card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 28px 22px;
+      text-align: center;
+      border-top: 4px solid var(--gold);
+      box-shadow: 0 4px 20px rgba(0,0,0,0.07);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .prog-card:hover { transform: translateY(-5px); box-shadow: 0 10px 30px rgba(0,0,0,0.12); }
+    .prog-card .icon {
+      font-size: 2.5rem;
+      margin-bottom: 12px;
+    }
+    .prog-card h4 {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+    .prog-card p {
+      font-size: 0.78rem;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+    .prog-card .count {
+      display: inline-block;
+      margin-top: 12px;
+      background: var(--navy);
+      color: var(--gold-light);
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 3px 12px;
+      border-radius: 20px;
+    }
+
+    /* ── NOTICE BOARD ── */
+    .notice-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    .notice-box {
+      background: var(--gray);
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid #dce5f0;
+    }
+    .notice-box-head {
+      background: var(--navy);
+      color: #fff;
+      padding: 14px 20px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      display: flex; align-items: center; gap: 8px;
+    }
+    .notice-box-head span { color: var(--gold-light); }
+    .notice-list { padding: 10px 0; }
+    .notice-item {
+      display: flex;
+      gap: 12px;
+      padding: 12px 20px;
+      border-bottom: 1px solid #dce5f0;
+      align-items: flex-start;
+    }
+    .notice-item:last-child { border-bottom: none; }
+    .notice-date {
+      background: var(--navy);
+      color: var(--gold-light);
+      font-size: 0.65rem;
+      font-weight: 700;
+      padding: 4px 8px;
+      border-radius: 4px;
+      text-align: center;
+      min-width: 42px;
+      flex-shrink: 0;
+    }
+    .notice-item p {
+      font-size: 0.8rem;
+      color: var(--text);
+      line-height: 1.5;
+    }
+    .notice-item .new {
+      background: var(--saffron);
+      color: #fff;
+      font-size: 0.6rem;
+      font-weight: 700;
+      padding: 1px 6px;
+      border-radius: 3px;
+      margin-left: 6px;
+    }
+
+    /* ── VC MESSAGE ── */
+    .vc { background: linear-gradient(135deg, #001a33, #003366); color: #fff; }
+    .vc-inner {
+      max-width: 1000px;
+      margin: 0 auto;
+      display: flex;
+      gap: 40px;
+      align-items: center;
+    }
+    .vc-photo {
+      width: 160px; height: 160px;
+      border-radius: 50%;
+      border: 5px solid var(--gold);
+      background: linear-gradient(135deg, #002244, #004080);
+      flex-shrink: 0;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 3.5rem;
+      box-shadow: 0 0 0 4px rgba(200,151,58,0.3);
+    }
+    .vc-text h3 {
+      font-size: 1.4rem;
+      font-weight: 800;
+      color: var(--gold-light);
+      margin-bottom: 8px;
+    }
+    .vc-text blockquote {
+      font-size: 0.9rem;
+      line-height: 1.8;
+      color: #aac8f0;
+      border-left: 3px solid var(--gold);
+      padding-left: 16px;
+      font-style: italic;
+    }
+    .vc-name {
+      margin-top: 14px;
+      font-weight: 700;
+      color: #fff;
+      font-size: 0.9rem;
+    }
+    .vc-name span { color: var(--gold); font-size: 0.78rem; font-weight: 400; }
+
+    /* ── GALLERY ── */
+    .gallery { background: var(--gray); }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    .gallery-item {
+      border-radius: 8px;
+      overflow: hidden;
+      aspect-ratio: 4/3;
+      background: linear-gradient(135deg, #002244, #004080);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 2rem;
+      position: relative;
+      cursor: pointer;
+      transition: transform 0.2s;
+      border: 2px solid rgba(200,151,58,0.3);
+    }
+    .gallery-item:hover { transform: scale(1.03); }
+    .gallery-item .caption {
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      background: rgba(0,34,68,0.85);
+      color: var(--gold-light);
+      font-size: 0.7rem;
+      font-weight: 600;
+      padding: 6px 10px;
+      text-align: center;
+    }
+
+    /* ── CONTACT ── */
+    .contact { background: #fff; }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 24px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    .contact-card {
+      background: var(--gray);
+      border-radius: 12px;
+      padding: 28px 22px;
+      text-align: center;
+      border-bottom: 4px solid var(--gold);
+    }
+    .contact-card .icon { font-size: 2rem; margin-bottom: 12px; }
+    .contact-card h4 { font-size: 0.95rem; font-weight: 700; color: var(--navy); margin-bottom: 8px; }
+    .contact-card p { font-size: 0.82rem; color: var(--muted); line-height: 1.7; }
+    .contact-card a { color: var(--navy); text-decoration: none; font-weight: 600; }
+    .contact-card a:hover { color: var(--saffron); }
+
+    /* ── FOOTER ── */
+    footer {
+      background: #001122;
+      color: #7a9cc0;
+      padding: 40px 40px 20px;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 30px;
+      max-width: 1100px;
+      margin: 0 auto 30px;
+    }
+    .footer-about .logo-row {
+      display: flex; align-items: center; gap: 12px;
+      margin-bottom: 14px;
+    }
+    .footer-mini-logo {
+      width: 48px; height: 48px;
+      border-radius: 50%;
+      background: var(--navy);
+      border: 2px solid var(--gold);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.4rem;
+    }
+    .footer-about h4 { color: #fff; font-size: 0.95rem; font-weight: 700; }
+    .footer-about p { font-size: 0.78rem; line-height: 1.7; margin-top: 6px; }
+    .footer-col h5 {
+      color: var(--gold-light);
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 14px;
+    }
+    .footer-col ul { list-style: none; }
+    .footer-col ul li { margin-bottom: 8px; }
+    .footer-col ul li a {
+      color: #7a9cc0;
+      text-decoration: none;
+      font-size: 0.78rem;
+      transition: color 0.2s;
+    }
+    .footer-col ul li a:hover { color: var(--gold-light); }
+    .footer-bottom {
+      max-width: 1100px;
+      margin: 0 auto;
+      border-top: 1px solid #1a2e44;
+      padding-top: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.72rem;
+    }
+    .footer-bottom a { color: var(--gold); text-decoration: none; }
+
+    /* Emblem SVG */
+    .emblem {
+      display: block;
+    }
+
+    @media (max-width: 768px) {
+      header { padding: 14px 16px; }
+      .header-text h1 { font-size: 1rem; }
+      nav ul { overflow-x: auto; }
+      .about-grid, .notice-grid, .contact-grid, .footer-grid { grid-template-columns: 1fr; }
+      .prog-grid { grid-template-columns: 1fr 1fr; }
+      .gallery-grid { grid-template-columns: 1fr 1fr; }
+      .vc-inner { flex-direction: column; text-align: center; }
+      .hero-content h2 { font-size: 1.8rem; }
+      section { padding: 40px 16px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- TOP STRIP -->
+<div class="top-strip">
+  <span>🇮🇳 India's First Government Skill University | Est. 2016 | Dudhola, Palwal, Haryana</span>
+  <div>
+    <a href="#">Student Portal</a>
+    <a href="#">RTI</a>
+    <a href="#">Grievance</a>
+    <a href="#">NIRF</a>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header>
+  <div class="logo-circle">
+    <!-- SVG Emblem for SVSU -->
+    <svg class="logo-svg emblem" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+      <!-- Outer ring -->
+      <circle cx="50" cy="50" r="48" fill="none" stroke="#C8973A" stroke-width="2.5"/>
+      <circle cx="50" cy="50" r="43" fill="none" stroke="#003366" stroke-width="1"/>
+      <!-- Gear/Vishwakarma wheel -->
+      <circle cx="50" cy="50" r="20" fill="#003366"/>
+      <circle cx="50" cy="50" r="14" fill="#C8973A"/>
+      <circle cx="50" cy="50" r="8" fill="#fff"/>
+      <!-- Gear teeth -->
+      <g fill="#003366">
+        <rect x="47.5" y="26" width="5" height="8" rx="2"/>
+        <rect x="47.5" y="66" width="5" height="8" rx="2" transform="rotate(180 50 50)"/>
+        <rect x="26" y="47.5" width="8" height="5" rx="2"/>
+        <rect x="66" y="47.5" width="8" height="5" rx="2"/>
+        <!-- Diagonal teeth -->
+        <rect x="47.5" y="26" width="5" height="8" rx="2" transform="rotate(45 50 50)"/>
+        <rect x="47.5" y="26" width="5" height="8" rx="2" transform="rotate(90 50 50)"/>
+        <rect x="47.5" y="26" width="5" height="8" rx="2" transform="rotate(135 50 50)"/>
+        <rect x="47.5" y="26" width="5" height="8" rx="2" transform="rotate(225 50 50)"/>
+        <rect x="47.5" y="26" width="5" height="8" rx="2" transform="rotate(270 50 50)"/>
+        <rect x="47.5" y="26" width="5" height="8" rx="2" transform="rotate(315 50 50)"/>
+      </g>
+      <!-- Haryana logo / book + lamp -->
+      <text x="50" y="54" text-anchor="middle" font-size="9" fill="#fff" font-family="serif" font-weight="bold">SVSU</text>
+      <!-- Motto band -->
+      <path id="arc" d="M 15,50 A 35,35 0 0,1 85,50" fill="none"/>
+      <text font-size="5.5" fill="#C8973A" font-family="serif">
+        <textPath href="#arc" startOffset="5%">योगः कर्मसु कौशलम्</textPath>
+      </text>
+      <!-- Stars decoration -->
+      <circle cx="50" cy="18" r="2.5" fill="#C8973A"/>
+      <circle cx="50" cy="82" r="2.5" fill="#C8973A"/>
+      <circle cx="18" cy="50" r="2.5" fill="#C8973A"/>
+      <circle cx="82" cy="50" r="2.5" fill="#C8973A"/>
+    </svg>
+  </div>
+
+  <div class="header-text">
+    <div class="hindi">श्री विश्वकर्मा कौशल विश्वविद्यालय</div>
+    <h1>Shri Vishwakarma Skill University</h1>
+    <div class="subtitle">Established by Govt. of Haryana Act No. 25 of 2016 · Dudhola, Palwal, Haryana</div>
+  </div>
+
+  <div class="header-right">
+    <div class="badges">
+      <span class="badge">UGC Approved</span>
+      <span class="badge">AICTE</span>
+      <span class="badge nirf">NIRF Rank #2</span>
+    </div>
+    <div class="accred">Recognised by NSDC · NCVT · NAAC Accredited</div>
+    <div style="display:flex;gap:6px;margin-top:4px;">
+      <!-- Haryana Govt seal placeholder -->
+      <div style="background:rgba(255,255,255,0.12);border-radius:6px;padding:4px 10px;font-size:0.65rem;color:#aac8f0;">Govt. of Haryana</div>
+      <div style="background:rgba(255,165,0,0.2);border-radius:6px;padding:4px 10px;font-size:0.65rem;color:var(--gold-light);">India's First Skill Univ.</div>
+    </div>
+  </div>
+</header>
+
+<!-- NAV -->
+<nav>
+  <ul>
+    <li><a href="#" class="active">🏠 Home</a></li>
+    <li><a href="#about">About Us</a></li>
+    <li><a href="#programs">Programs</a></li>
+    <li><a href="#">Admissions</a></li>
+    <li><a href="#">Academics</a></li>
+    <li><a href="#">Research</a></li>
+    <li><a href="#">Industry</a></li>
+    <li><a href="#">Campus Life</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="#" style="color:var(--gold-light);">📋 Apply Now</a></li>
+  </ul>
+</nav>
+
+<!-- TICKER -->
+<div class="ticker-wrap">
+  <span class="ticker-label">📢 NOTICE</span>
+  <span class="ticker-inner">
+    Admissions Open 2025-26 for B.Tech, B.Voc, MBA, M.Tech Programs &nbsp;|&nbsp; SVSU ranked 2nd in Skill University Category by NIRF 2024 &nbsp;|&nbsp; Last date to apply for Scholarship: 30th June 2025 &nbsp;|&nbsp; Campus Placement Drive: TCS, Infosys, Hero MotoCorp &nbsp;|&nbsp; SVSU Signs MoU with JBM Group for Automotive Skills Training &nbsp;|&nbsp; New Hostel Block Inaugurated at Dudhola Campus
+  </span>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-content">
+    <span class="hero-tag">🏛️ India's First Government Skill University</span>
+    <h2>Empowering Youth with <span>Industry-Ready Skills</span></h2>
+    <p>Bridging the gap between academia and industry through dual education, on-job training, and hands-on learning at our 83-acre campus in Dudhola, Palwal.</p>
+    <div class="hero-btns">
+      <a href="#" class="btn-primary">Apply for Admission 2025</a>
+      <a href="#about" class="btn-outline">Explore University</a>
+    </div>
+  </div>
+</div>
+
+<!-- STATS BAR -->
+<div class="stats-bar">
+  <div class="stat-item">
+    <div class="num">83<span>ac</span></div>
+    <div class="lbl">Campus Area</div>
+  </div>
+  <div class="stat-item">
+    <div class="num">50<span>+</span></div>
+    <div class="lbl">Programs Offered</div>
+  </div>
+  <div class="stat-item">
+    <div class="num">200<span>+</span></div>
+    <div class="lbl">Industry Partners</div>
+  </div>
+  <div class="stat-item">
+    <div class="num">2016</div>
+    <div class="lbl">Year Established</div>
+  </div>
+  <div class="stat-item">
+    <div class="num">#2<span></span></div>
+    <div class="lbl">NIRF Skill University</div>
+  </div>
+  <div class="stat-item">
+    <div class="num">60<span>%</span></div>
+    <div class="lbl">OJT in Curriculum</div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-grid">
+    <div class="about-img">
+      <div class="campus-placeholder">
+        <div class="bldg-icon">🏛️</div>
+        <div style="position:relative;z-index:1;text-align:center;">
+          <div style="font-size:1.1rem;font-weight:700;color:var(--gold-light);margin-bottom:6px;">SVSU Main Campus</div>
+          <div style="font-size:0.75rem;">Dudhola, Palwal, Haryana</div>
+          <div style="margin-top:16px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap;z-index:1;position:relative;">
+            <span style="background:rgba(200,151,58,0.2);border:1px solid var(--gold);padding:4px 10px;border-radius:20px;font-size:0.68rem;color:var(--gold-light);">High-Tech Labs</span>
+            <span style="background:rgba(200,151,58,0.2);border:1px solid var(--gold);padding:4px 10px;border-radius:20px;font-size:0.68rem;color:var(--gold-light);">E-Library</span>
+            <span style="background:rgba(200,151,58,0.2);border:1px solid var(--gold);padding:4px 10px;border-radius:20px;font-size:0.68rem;color:var(--gold-light);">Sports Complex</span>
+            <span style="background:rgba(200,151,58,0.2);border:1px solid var(--gold);padding:4px 10px;border-radius:20px;font-size:0.68rem;color:var(--gold-light);">Hostel</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="about-text">
+      <h3>About SVSU</h3>
+      <p>Shri Vishwakarma Skill University (SVSU) is <strong>India's first Government Skill University</strong>, established in 2016 by the Government of Haryana under Act No. 25. Located at Dudhola village of Palwal district, SVSU spans a 83-acre campus with world-class infrastructure.</p>
+      <p>Inspired by ancient institutions like Takshila and Nalanda, SVSU is dedicated to bridging the gap between academic learning and practical industry skills, with a unique <strong>Dual Education Model</strong> that integrates classroom learning with On-Job Training (OJT).</p>
+      <div class="highlight">
+        "योगः कर्मसु कौशलम् — Excellence in skill is the highest form of Yoga." — SVSU Motto
+      </div>
+      <div style="margin-top:20px;display:flex;gap:14px;flex-wrap:wrap;">
+        <a href="#" class="btn-primary" style="font-size:0.82rem;padding:10px 20px;">Read More</a>
+        <a href="#" class="btn-outline" style="font-size:0.82rem;padding:10px 20px;color:var(--navy);border-color:var(--navy);">Download Brochure</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROGRAMS -->
+<section id="programs" class="programs">
+  <div class="section-title">
+    <div class="tag">Academics</div>
+    <h3>Our Programs</h3>
+  </div>
+  <div class="prog-grid">
+    <div class="prog-card">
+      <div class="icon">⚙️</div>
+      <h4>Engineering & Technology</h4>
+      <p>B.Tech and M.Tech programs in Mechanical, Electronics, Automation, and IT with deep industry integration.</p>
+      <span class="count">8 Programs</span>
+    </div>
+    <div class="prog-card">
+      <div class="icon">🏥</div>
+      <h4>Healthcare & Allied Sciences</h4>
+      <p>Skill-based programs in Nursing, Medical Lab, Paramedics, and Healthcare Management.</p>
+      <span class="count">6 Programs</span>
+    </div>
+    <div class="prog-card">
+      <div class="icon">🏨</div>
+      <h4>Hospitality & Tourism</h4>
+      <p>Hotel Management, Food Technology, and Tourism programs with industry placements at leading chains.</p>
+      <span class="count">5 Programs</span>
+    </div>
+    <div class="prog-card">
+      <div class="icon">💼</div>
+      <h4>Management & Finance</h4>
+      <p>MBA and Post-Graduate Diploma programs focused on entrepreneurship, banking, and business skills.</p>
+      <span class="count">4 Programs</span>
+    </div>
+    <div class="prog-card">
+      <div class="icon">🌾</div>
+      <h4>Agriculture & Rural Dev.</h4>
+      <p>Modern agri-tech, food processing, and rural development skill programs aligned with NSQF.</p>
+      <span class="count">4 Programs</span>
+    </div>
+    <div class="prog-card">
+      <div class="icon">💻</div>
+      <h4>IT & Digital Skills</h4>
+      <p>Programs in Software Development, Cybersecurity, Data Analytics, and AI with industry mentors.</p>
+      <span class="count">7 Programs</span>
+    </div>
+  </div>
+</section>
+
+<!-- NOTICE BOARD -->
+<section>
+  <div class="section-title">
+    <div class="tag">Updates</div>
+    <h3>Notice Board</h3>
+  </div>
+  <div class="notice-grid">
+    <div class="notice-box">
+      <div class="notice-box-head">📋 <span>Announcements</span> &amp; Notices</div>
+      <div class="notice-list">
+        <div class="notice-item">
+          <div class="notice-date">MAY<br>20</div>
+          <p>Admission 2025-26: Applications invited for B.Tech, B.Voc, MBA programs <span class="new">NEW</span></p>
+        </div>
+        <div class="notice-item">
+          <div class="notice-date">MAY<br>15</div>
+          <p>Result Declared: Even Semester Examination 2024-25 <span class="new">NEW</span></p>
+        </div>
+        <div class="notice-item">
+          <div class="notice-date">MAY<br>10</div>
+          <p>Scholarship Portal Open: Last Date 30 June 2025</p>
+        </div>
+        <div class="notice-item">
+          <div class="notice-date">APR<br>28</div>
+          <p>Guest Lecture by Industry Experts: Hero MotoCorp & TCS</p>
+        </div>
+        <div class="notice-item">
+          <div class="notice-date">APR<br>20</div>
+          <p>New MoU signed with JBM Group for Automotive Skill Training</p>
+        </div>
+      </div>
+    </div>
+    <div class="notice-box">
+      <div class="notice-box-head">🎓 <span>Recruitment</span> &amp; Placement News</div>
+      <div class="notice-list">
+        <div class="notice-item">
+          <div class="notice-date">MAY<br>18</div>
+          <p>Campus Placement Drive: Concentrix – IT Support &amp; BPO Roles <span class="new">NEW</span></p>
+        </div>
+        <div class="notice-item">
+          <div class="notice-date">MAY<br>12</div>
+          <p>Infosys Campus Recruitment: Applications invited from B.Tech 2025 Batch</p>
+        </div>
+        <div class="notice-item">
+          <div class="notice-date">MAY<br>05</div>
+          <p>Recruitment for Teaching Faculty Positions – Apply Online</p>
+        </div>
+        <div class="notice-item">
+          <div class="notice-date">APR<br>25</div>
+          <p>Walk-in Interview: Lab Technician, Library Assistant positions</p>
+        </div>
+        <div class="notice-item">
+          <div class="notice-date">APR<br>18</div>
+          <p>Tender Notice: Canteen Services, Hostel Mess Management 2025-26</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VC MESSAGE -->
+<section class="vc">
+  <div class="vc-inner">
+    <div class="vc-photo">👨‍🎓</div>
+    <div class="vc-text">
+      <h3>Message from the Vice-Chancellor</h3>
+      <blockquote>
+        "Shri Vishwakarma Skill University was founded with a singular mission — to empower India's youth with skills that matter in the real world. At SVSU, education is not confined to classrooms; students learn by doing, by engaging with industry, and by building the confidence to contribute meaningfully to society and the nation's growth. We invite you to be part of this transformative journey."
+      </blockquote>
+      <div class="vc-name">
+        Prof. Raj Nehru <br>
+        <span>Vice-Chancellor, Shri Vishwakarma Skill University</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery">
+  <div class="section-title">
+    <div class="tag">Campus Life</div>
+    <h3>Photo Gallery</h3>
+  </div>
+  <div class="gallery-grid">
+    <div class="gallery-item" style="background:linear-gradient(135deg,#001a33,#003366);">
+      🏛️<div class="caption">Main Building</div>
+    </div>
+    <div class="gallery-item" style="background:linear-gradient(135deg,#002244,#004080);">
+      🔬<div class="caption">Science Labs</div>
+    </div>
+    <div class="gallery-item" style="background:linear-gradient(135deg,#001a33,#00539C);">
+      📚<div class="caption">Central Library</div>
+    </div>
+    <div class="gallery-item" style="background:linear-gradient(135deg,#002f5f,#004080);">
+      🏟️<div class="caption">Sports Complex</div>
+    </div>
+    <div class="gallery-item" style="background:linear-gradient(135deg,#003366,#001a33);">
+      🖥️<div class="caption">Computer Centre</div>
+    </div>
+    <div class="gallery-item" style="background:linear-gradient(135deg,#002244,#001a33);">
+      🎓<div class="caption">Convocation Hall</div>
+    </div>
+    <div class="gallery-item" style="background:linear-gradient(135deg,#001a33,#002f5f);">
+      🌳<div class="caption">Green Campus</div>
+    </div>
+    <div class="gallery-item" style="background:linear-gradient(135deg,#003366,#00539C);">
+      🏠<div class="caption">Student Hostel</div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <div class="section-title">
+    <div class="tag">Get In Touch</div>
+    <h3>Contact Us</h3>
+  </div>
+  <div class="contact-grid">
+    <div class="contact-card">
+      <div class="icon">📍</div>
+      <h4>Address</h4>
+      <p>Shri Vishwakarma Skill University<br>Village Dudhola, Palwal District<br>Haryana – 121102, India</p>
+    </div>
+    <div class="contact-card">
+      <div class="icon">📞</div>
+      <h4>Phone & Email</h4>
+      <p>
+        <a href="tel:+911242746800">+91 124 274 6800</a><br>
+        <a href="mailto:admissions@svsu.ac.in">admissions@svsu.ac.in</a><br>
+        <a href="mailto:info@svsu.ac.in">info@svsu.ac.in</a>
+      </p>
+    </div>
+    <div class="contact-card">
+      <div class="icon">🌐</div>
+      <h4>Online Portals</h4>
+      <p>
+        <a href="https://svsu.ac.in" target="_blank">www.svsu.ac.in</a><br>
+        <a href="#">Student Login</a><br>
+        <a href="#">Faculty Portal</a>
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-about">
+      <div class="logo-row">
+        <div class="footer-mini-logo">⚙️</div>
+        <div>
+          <h4>SVSU – Shri Vishwakarma Skill University</h4>
+        </div>
+      </div>
+      <p>India's first Government Skill University, established by the Govt. of Haryana. Empowering youth with industry-aligned skills since 2016 at Dudhola, Palwal.</p>
+      <div style="margin-top:14px;display:flex;gap:10px;">
+        <a href="#" style="background:#1877f2;color:#fff;padding:6px 12px;border-radius:4px;font-size:0.72rem;text-decoration:none;">Facebook</a>
+        <a href="#" style="background:#1da1f2;color:#fff;padding:6px 12px;border-radius:4px;font-size:0.72rem;text-decoration:none;">Twitter</a>
+        <a href="#" style="background:#e4405f;color:#fff;padding:6px 12px;border-radius:4px;font-size:0.72rem;text-decoration:none;">Instagram</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h5>Quick Links</h5>
+      <ul>
+        <li><a href="#">About University</a></li>
+        <li><a href="#">Vice Chancellor</a></li>
+        <li><a href="#">Statutory Bodies</a></li>
+        <li><a href="#">Annual Reports</a></li>
+        <li><a href="#">RTI Act</a></li>
+        <li><a href="#">NIRF Data</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Academics</h5>
+      <ul>
+        <li><a href="#">Courses Offered</a></li>
+        <li><a href="#">Departments</a></li>
+        <li><a href="#">Examinations</a></li>
+        <li><a href="#">Results</a></li>
+        <li><a href="#">Syllabus</a></li>
+        <li><a href="#">Academic Calendar</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Student Services</h5>
+      <ul>
+        <li><a href="#">Admissions</a></li>
+        <li><a href="#">Scholarships</a></li>
+        <li><a href="#">Placements</a></li>
+        <li><a href="#">Hostel</a></li>
+        <li><a href="#">Grievance Cell</a></li>
+        <li><a href="#">Anti-Ragging</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 Shri Vishwakarma Skill University, Haryana. All rights reserved.</span>
+    <span>Designed with 🤝 for skill-based education | <a href="https://svsu.ac.in">svsu.ac.in</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
